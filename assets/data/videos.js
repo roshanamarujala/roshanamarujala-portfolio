@@ -1,0 +1,50 @@
+/* ============================================================
+   MY VIDEO LIBRARY, performances, clips and process, in motion.
+   `yt` (YouTube ID) or `url` (local/Drive MP4) makes a card playable.
+   `clips` = number of source clips held in my personal archive.
+   thumb = the image used as the card's poster.
+   ============================================================ */
+window.VIDEOS = [
+  { title:"My Theatre Showreel", cat:"Showreel", date:"", event:"A minute inside my theatre", clips:0, dur:"1:11", thumb:"media/productions/kholdo-stage-1.jpg", url:"media/video/showreel.mp4", featured:true,
+    desc:"The shortest answer I can give to ‘what do you do?’, a cut of the productions, street performances and stages that have shaped me over the last decade." },
+  { title:"Khol Do, Full Performance", cat:"Stage Performances", date:"Oct 2024", event:"Manto · JNUSU, KC Open-Air Theatre, JNU", clips:52, thumb:"media/productions/kholdo-stage-1.jpg", yt:"", featured:true,
+    desc:"My full staging of Manto’s partition story, the production I’m proudest to have directed in my JNU years." },
+  { title:"Khol Do, Behind the Scenes", cat:"Behind the Scenes", date:"2024", event:"Rehearsals & stagecraft", clips:12, thumb:"media/productions/kholdo-stage-2.jpg", yt:"",
+    desc:"The rehearsal, light and sound design I built behind the production." },
+  { title:"Samvaad, India Gate", cat:"Stage Performances", date:"Feb 2024", event:"MoEF&CC · WWF · India Gate", clips:47, thumb:"media/productions/samvaad-indiagate-1.jpg", yt:"", featured:true,
+    desc:"Our street performance at India Gate for the environment, theatre carried to the heart of the capital." },
+  { title:"Bayen", cat:"Stage Performances", date:"Mar 2026", event:"Mahasweta Devi · JNUSU", clips:9, thumb:"media/posters/poster-25.jpg", yt:"",
+    desc:"Mahasweta Devi’s study of motherhood and social exile, a production I’m bringing to the open-air stage." },
+  { title:"Gagan Damama Bajyo, Highlights", cat:"Performance Clips", date:"Mar 2025", event:"Piyush Mishra · JNUSU", clips:0, thumb:"media/posters/poster-36.jpg", yt:"",
+    desc:"My musical on the life of Bhagat Singh, staged in the open air." },
+  { title:"The Theatre of Liberation, Courtroom Drama", cat:"Jury Engagements", date:"Feb 2026", event:"VIPS, Voice of the Voiceless", clips:38, thumb:"media/posters/poster-43.jpg", yt:"",
+    desc:"Adjudicating a courtroom-drama competition on oppression and justice." },
+  { title:"Theatre & Life Skills, LEC Workshop", cat:"Workshops", date:"Mar 2023", event:"Linguistic Empowerment Cell, JNU", clips:9, thumb:"media/posters/poster-17.jpg", yt:"",
+    desc:"Facilitating 21st-century life skills through theatre." },
+  { title:"Ek Kadam, Waste Management", cat:"Performance Clips", date:"Feb 2023", event:"MoEF&CC · EIACP · Mission LIFE", clips:28, thumb:"media/posters/poster-16.jpg", yt:"",
+    desc:"My street theatre on household waste and sustainable living." },
+  { title:"SOCH, Sign Language Awareness", cat:"Performance Clips", date:"Sep 2023", event:"Intl. Day of Sign Languages, JNU", clips:5, thumb:"media/posters/poster-21.jpg", yt:"",
+    desc:"Science and sign-language awareness, told through performance." },
+  { title:"Blood Donation Awareness", cat:"Event Highlights", date:"Jun 2022", event:"World Blood Donor Day · Ministry of Health", clips:9, thumb:"media/posters/poster-14.jpg", yt:"",
+    desc:"Civic-awareness street theatre I wrote and directed for public health." },
+  { title:"Pravaah, Environment Conservation", cat:"Performance Clips", date:"Jan 2024", event:"Intl. Conference on Environment & Society, JNU", clips:9, thumb:"media/posters/poster-23.jpg", yt:"",
+    desc:"My street performance on conservation." },
+  { title:"JNU Drama Club, Orientation", cat:"Behind the Scenes", date:"2023", event:"JNU Drama Club", clips:1, thumb:"media/posters/poster-20.jpg", yt:"",
+    desc:"Building the club’s new cohort of theatre-makers as Convenor." },
+  { title:"Barah X Barah", cat:"Media Appearances", date:"2024", event:"Feature film · dir. Gaurav Madan", clips:0, thumb:"media/posters/poster-12.jpg", yt:"",
+    desc:"My screen work in a theatrical-realist feature." },
+  { title:"Summer of 77", cat:"Media Appearances", date:"2026", event:"SonyLIV · dir. Sudhir Mishra", clips:0, thumb:"", yt:"",
+    desc:"The upcoming SonyLIV web series I act in, directed by Sudhir Mishra." },
+  { title:"Hindi Voice-Over & Narration", cat:"Voice Performance", date:"2025", event:"Commissioned narration", clips:3, thumb:"", yt:"",
+    desc:"My professional Hindi narration and dubbing work." },
+  { title:"Child Labour, Mono-Act", cat:"Monologues", date:"Feb 2019", event:"Abhikalpan, BHU", clips:0, dur:"", thumb:"", yt:"",
+    desc:"A solo mime I wrote and performed confronting child labour." },
+  { title:"Khol Do, Rehearsal Footage", cat:"Rehearsals", date:"2024", event:"JNU Drama Club", clips:8, dur:"", thumb:"media/productions/kholdo-stage-2.jpg", yt:"",
+    desc:"Building the partition drama in the rehearsal room." },
+  { title:"Public Speaking, Conferences & Extempore", cat:"Public Speaking", date:"2019–2026", event:"BHU · JNU · national conferences", clips:0, dur:"", thumb:"", yt:"",
+    desc:"My award-winning extempore, debate and conference engagements." },
+  { title:"Inter-University Youth Festival Coverage", cat:"Festival Coverage", date:"2018–2019", event:"AIU East Zone · BHU", clips:0, dur:"", thumb:"media/posters/poster-05.jpg", yt:"",
+    desc:"Footage from my years on the national university festival circuit." },
+  { title:"Safed Bhalu, Documentary", cat:"Documentary Material", date:"Upcoming", event:"dir. Prof. Nilambuj Singh", clips:0, dur:"", thumb:"media/posters/poster-13.jpg", yt:"",
+    desc:"My screen work in an independent documentary." }
+];
